@@ -1,0 +1,76 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# Python tooling and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local caches, generated outputs and test reports
+.cache/
+.tmp/
+tmp/
+temp/
+build/
+dist/
+out/
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+test-results/
+*.log
+
+# Documentation build output
+_site/
+site/
+docs/_build/
+*.aux
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+
+# Embedded tooling / compiled artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.elf
+*.axf
+*.map
+*.hex
+*.bin
+*.d
+*.gcda
+*.gcno
+
+# Credentials and private keys (never commit)
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Keep source examples, schemas, templates, and authored Markdown tracked.
