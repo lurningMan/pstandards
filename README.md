@@ -17,15 +17,19 @@
 | --- | --- | --- |
 | ESS-SWA-001 | Software Functional Composition | Units, modules, components, features, ownership, interfaces, cohesion, and coupling |
 | ESS-SWA-002 | Data and Interface Design Patterns | Data ownership, storage, access, exchange, execution, and pattern selection |
+| ESS-SWA-003 | Software Execution Architecture | Execution activities, activation, scheduling, orchestration, synchronization, timing, and supervision |
 | ESS-CM-001 | Engineering Configuration and Baseline Management | Configuration items, development streams, revisions, change integration, baselines, and qualification |
 
 Standards are initially being prepared as **v0.1.0 — Draft for Review**. A draft is not an approved organizational policy.
+
+The [temporary roadmap](ROADMAP.md) records tentative future topics; it is not normative.
 
 ## Repository map
 
 ```text
 /
 ├── README.md                      # This entry point and asset naming rules
+├── ROADMAP.md                    # Temporary, nonnormative topic plan
 ├── .gitignore
 ├── standards/
 │   └── <STANDARD-ID>/
@@ -67,5 +71,5 @@ Propose substantive changes on a review branch and submit a pull request. Preser
 - Use the standards register to locate governing documents; search by stable standard/requirement IDs when names change.
 - Do not invent missing standards, requirements, approvals, or baseline status.
 - Keep normative and informative content distinguishable; flag unresolved decisions instead of assuming them.
-- Preserve consistency across ESS-SWA-001, ESS-SWA-002, and ESS-CM-001 when changing shared concepts.
+- Preserve consistency across ESS-SWA-001, ESS-SWA-002, ESS-SWA-003, and ESS-CM-001 when changing shared concepts.
 - Prefer reviewable changes and explain the rationale for new or altered SHALL statements.

@@ -3,7 +3,7 @@
 | Metadata | Value |
 | --- | --- |
 | Identifier | ESS-SWA-001 |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | Draft for Review — not approved |
 | Classification | Engineering standard |
 
@@ -82,6 +82,10 @@ TorqueControl feature ------> MotorControl component
 Diagnostics feature --------> RotorPosition component
 ```
 
+
+## Execution allocation and functional ownership (informative)
+
+Functional components own behavior and modules, not necessarily threads, interrupts, or dispatchers. A single execution context can invoke activities from multiple components, while one component can contribute activities to multiple contexts. Activation, execution-context allocation, scheduling, orchestration, and temporal feasibility are governed by [ESS-SWA-003](../ESS-SWA-003/STANDARD.md). Centralized and distributed orchestration are both permissible; neither changes module/component ownership.
 
 ## 12. Conformance review checklist (informative)
 

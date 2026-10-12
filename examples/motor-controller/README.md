@@ -13,3 +13,7 @@ This example will apply the standards to an STM32-based motor controller with a 
 ## Intended follow-up
 
 Add complete example requirements, interface headers, configuration diagrams, and illustrative qualification traceability after the standards' initial review.
+
+## Execution architecture (ESS-SWA-003)
+
+The fast ISR, 100 Hz supervisory task, and event-driven network task are execution contexts, not functional components. One context can execute activities from multiple components. Centralized control-chain coordination or distributed event-driven orchestration can both conform when activation ownership, ordering, timing, and handoff semantics are explicit.

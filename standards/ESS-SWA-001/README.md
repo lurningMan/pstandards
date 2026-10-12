@@ -1,6 +1,6 @@
 # ESS-SWA-001 — Software Functional Composition
 
-**Version:** 0.1.0  
+**Version:** 0.1.1  
 **Status:** Draft for Review
 
 Defines software units, modules, components and cross-disciplinary features, with ownership, boundaries, cohesion, coupling, and traceability.
@@ -10,3 +10,5 @@ Defines software units, modules, components and cross-disciplinary features, wit
 - [Repository navigation and naming](../../README.md)
 
 This draft is proposed for technical review and is not yet an approved policy.
+
+- [Companion execution architecture standard](../ESS-SWA-003/STANDARD.md)
