@@ -3,7 +3,7 @@
 | Metadata | Value |
 | --- | --- |
 | Identifier | ESS-SWA-002 |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | Draft for Review — not approved |
 | Classification | Engineering standard |
 
@@ -125,6 +125,10 @@ For a motor controller, fast FOC working state is normally P1; rotor measurement
 
 Future revisions may standardize optional validity/freshness encodings, generated API naming, concurrency primitives, asynchronous service protocols, and detailed header conventions. These are intentionally not universal requirements in v0.1.0.
 
+
+## Execution architecture relationship (informative)
+
+This standard specifies the meaning and interaction semantics of data and interfaces, including freshness, validity, blocking, ISR safety, and synchronization expectations. [ESS-SWA-003](../ESS-SWA-003/STANDARD.md) specifies activity activation, scheduling, execution contexts, and the synchronization mechanisms used to satisfy those contracts. Centralized and distributed orchestration are both allowed; neither relaxes the interface contract. Data contract ownership and execution authority are distinct.
 
 ## 12. Conformance review checklist (informative)
 
