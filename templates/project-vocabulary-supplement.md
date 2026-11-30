@@ -1,13 +1,13 @@
 # Project vocabulary supplement (template)
 
-Informative template; see ESS-SWD-001. Baseline: AUTOSAR CP R25-11 SW-C and System Modeling Guide, Document 207, Appendix A, Short Name / Long Name columns. Project supplements are not ESS-wide keywords.
+Informative template; see ESS-SWD-001. Baseline: AUTOSAR CP R25-11 SW-C and System Modeling Guide, Document 207, Appendix A, Abbreviation / Long Name columns. Project supplements are not ESS-wide keywords.
 
 Project: ___  
 Revision: ___  
 Approval / review record: ___  
 Applicable configuration(s): ___
 
-| Short Name | Long Name | Meaning / usage restrictions | Reason no suitable Appendix A entry exists | Review / approval |
+| Abbreviation | Long Name | Meaning / usage restrictions | Reason no suitable Appendix A entry exists | Review / approval |
 | --- | --- | --- | --- | --- |
 | | | | | |
 

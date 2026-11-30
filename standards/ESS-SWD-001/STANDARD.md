@@ -15,7 +15,7 @@ Establishes technology-independent semantic identifier conventions for project-a
 
 **SHALL** denotes a mandatory conformance requirement. **SHOULD** denotes a recommendation whose deviation warrants rationale. **MAY** denotes a permitted choice. Only the identified requirements in Section 3 are normative; subsequent grammar and definitions explain those requirements.
 
-Normative vocabulary reference: AUTOSAR Classic Platform R25-11, *SW-C and System Modeling Guide*, document ID 207, published 2025-11-27, Appendix A, AI Specification Keyword Set (AISpecificationKeywordSet), pp. 62–116. Use the **Short Name** column paired with the **Long Name** column and description, not the separate Abbreviation column. This is an ESS vocabulary selection rule, not adoption of all AUTOSAR modeling or RTE naming rules.
+Normative vocabulary reference: AUTOSAR Classic Platform R25-11, *SW-C and System Modeling Guide*, document ID 207, published 2025-11-27, Appendix A, AI Specification Keyword Set (AISpecificationKeywordSet), pp. 62–116. Use the **Abbreviation** column paired with the **Long Name** column and description, not the separate Short Name column. This is an ESS vocabulary selection rule, not adoption of all AUTOSAR modeling or RTE naming rules.
 
 Companion standards: [ESS-SWA-001](../ESS-SWA-001/STANDARD.md), [ESS-SWA-002](../ESS-SWA-002/STANDARD.md), [ESS-SWA-003](../ESS-SWA-003/STANDARD.md), [ESS-CM-001](../ESS-CM-001/STANDARD.md).
 
@@ -23,7 +23,7 @@ Companion standards: [ESS-SWA-001](../ESS-SWA-001/STANDARD.md), [ESS-SWA-002](..
 
 **ESS-SWD-001-NI-001** — Project-authored identifiers SHALL express the engineering purpose of the entity using controlled English vocabulary and SHALL be valid in the applicable implementation environment.
 
-**ESS-SWD-001-NI-002** — Identifier words SHALL use the applicable Short Name from the referenced R25-11 Appendix A for the intended Long Name and meaning, or a documented project-specific supplemental keyword when no suitable entry exists. The project SHALL retain the exact reference release and its applicable supplement as controlled artifacts.
+**ESS-SWD-001-NI-002** — Identifier words SHALL use the applicable Abbreviation from the referenced R25-11 Appendix A for the intended Long Name and meaning, or a documented project-specific supplemental keyword when no suitable entry exists. The project SHALL retain the exact reference release and its applicable supplement as controlled artifacts.
 
 **ESS-SWD-001-NI-003** — Supplemental vocabulary SHALL identify the short name, long name, meaning and usage restrictions where applicable. Supplements SHALL NOT redefine an existing short name to an unrelated meaning or introduce ambiguous abbreviations. Project-specific additions SHALL reside in project documentation rather than an ESS-wide keyword extension list.
 
@@ -61,7 +61,7 @@ Semantic identity is distinct from role classification, storage, calibration pol
 
 ## 5. Vocabulary and capitalization
 
-Use the exact Short Name column specified in Section 2; for example, Mot (Motor), Ctrl (Control), Pha (Phase), Measd (Measured), Vect (Vector), Mtrx (Matrix), Eve (Event), Wr (Write). Device Driver is Drvr1 in the Short Name column, not Drvr (the latter also denotes a vehicle driver). Where a keyword's long name or description does not express the intended meaning, do not reuse it simply because its spelling is attractive. The project supplement provides missing engineering terms, including mathematical forms and action words. Do not use numeric suffixes as a shortcut for arbitrary ambiguity; a digit intrinsic to a referenced Short Name is retained. Preserve capitalization, avoid leading or repeated underscores and avoid language-reserved identifiers.
+Use the exact Abbreviation column specified in Section 2; for example, Mot (Motor), Ctrl (Control), Pha (Phase), Measd (Measured), Vect (Vector), Mtrx (Matrix), Eve (Event), Wr (Write). Both device driver and vehicle driver use Drvr in the Abbreviation column; the intended meaning is determined by the descriptive context and documented contract. Where a keyword's long name or description does not express the intended meaning, do not reuse it simply because its spelling is attractive. The project supplement provides missing engineering terms, including mathematical forms and action words. Do not copy numeric disambiguators from the Short Name column. Where the same abbreviation denotes multiple meanings, use descriptive context and the governing specification to distinguish them; numeric index tokens from the Abbreviation column may be used where semantically applicable. Preserve capitalization, avoid leading or repeated underscores and avoid language-reserved identifiers.
 
 ## 6. Grammatical profiles
 
@@ -98,7 +98,7 @@ The architecture specification records publicly visible data and interfaces, eve
 
 ## 10. Informative examples and review
 
-See the [motor-controller example](../../examples/motor-controller/README.md), its project vocabulary supplement, and the [templates](../../templates/README.md). The examples demonstrate ESS grammar with Appendix A Short Names plus explicitly declared project-only vocabulary. They are not an assertion of full AUTOSAR modeling compliance.
+See the [motor-controller example](../../examples/motor-controller/README.md), its project vocabulary supplement, and the [templates](../../templates/README.md). The examples demonstrate ESS grammar with Appendix A Abbreviations plus explicitly declared project-only vocabulary. They are not an assertion of full AUTOSAR modeling compliance.
 
 - [ ] Does each token match its intended Long Name/description or a controlled project supplement?
 - [ ] Is the namespace the registered authority/provider/functional owner as appropriate?

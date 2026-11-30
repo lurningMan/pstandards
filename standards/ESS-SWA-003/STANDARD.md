@@ -210,7 +210,7 @@ A centralized coordinator can invoke `Acquire → Estimate → Control → Actua
 
 ## Functional entry points and bindings (informative)
 
-An entry point names the behavior exposed by a component; a callback is a relationship between an activation source and that behavior. For example, the conversion-completion event `AdcDrvr1_CnvnCmplEve` may activate `ISen_ProcCnvn`, without the latter's name encoding callback status. A periodic dispatcher or test harness could invoke the same entry point when its contract permits it. Middleware, provider code, an event router or a scheduler can establish the binding according to the selected interface and orchestration patterns. A single emitter may have multiple consumers; synchronous fan-out is not implied. Record the bindings explicitly in the architecture specification. See the [motor-controller worked example](../../examples/motor-controller/README.md).
+An entry point names the behavior exposed by a component; a callback is a relationship between an activation source and that behavior. For example, the conversion-completion event `AdcDrvr_CnvnCmplEve` may activate `ISen_ProcCnvn`, without the latter's name encoding callback status. A periodic dispatcher or test harness could invoke the same entry point when its contract permits it. Middleware, provider code, an event router or a scheduler can establish the binding according to the selected interface and orchestration patterns. A single emitter may have multiple consumers; synchronous fan-out is not implied. Record the bindings explicitly in the architecture specification. See the [motor-controller worked example](../../examples/motor-controller/README.md).
 
 ## 15. Conformance review checklist (informative)
 

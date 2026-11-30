@@ -1,12 +1,12 @@
 # Motor-controller project vocabulary (informative)
 
-Baseline: AUTOSAR CP R25-11, SW-C and System Modeling Guide, document 207, Appendix A, pp. 62–116. Exact **Short Name** column is used, as paired with Long Name and description. This sample project supplement is proposed for review, not an ESS vocabulary extension. The standard does not reproduce the source table.
+Baseline: AUTOSAR CP R25-11, SW-C and System Modeling Guide, document 207, Appendix A, pp. 62–116. Exact **Abbreviation** column is used, as paired with Long Name and description. This sample project supplement is proposed for review, not an ESS vocabulary extension. The standard does not reproduce the source table.
 
 ## Appendix A token audit
 
 The following limited subset records only the tokens used in corrected identifiers; numbers indicate PDF page numbers. Long names are included for disambiguation.
 
-| Short Name | Long Name / intended meaning | Page |
+| Abbreviation | Long Name / intended meaning | Page |
 | --- | --- | --- |
 | Acptd | Accepted | 62 |
 | Actv | Active | 63 |
@@ -26,7 +26,7 @@ The following limited subset records only the tokens used in corrected identifie
 | Data | Data | 76 |
 | Dc | DC | 77 |
 | Diagc | Diagnostic | 78 |
-| Drvr1 | Driver (device driver) | 80 |
+| Drvr | Driver (device driver) | 80 |
 | Duty | Duty | 80 |
 | Efc | Effective | 81 |
 | Ena | Enable | 81 |
@@ -90,7 +90,7 @@ The following limited subset records only the tokens used in corrected identifie
 
 ## Proposed project-only supplemental keywords
 
-| Short Name | Long Name | Meaning and restriction |
+| Abbreviation | Long Name | Meaning and restriction |
 | --- | --- | --- |
 | Scl | Scalar | Single engineering value, including Boolean; form suffix |
 | Enum | Enumeration | Value from discrete named alternatives; form suffix |
@@ -104,4 +104,4 @@ The following limited subset records only the tokens used in corrected identifie
 | Emit | Emit | Publish an event occurrence; not physical emission |
 | Init | Initialize | Establish initial component behavior/state; distinct from Ini (Initial) and Inin (Initialization) |
 
-The example selects Eve and Wr to realize the previously discussed event and write semantics, rather than introducing competing Evt or Write spellings. Vect and Mtrx replace Vec and Mat (Mat means Mathematical). Drvr1 is deliberately retained as the exact device-driver Short Name even though its Abbreviation is Drvr. R25-11 Appendix A is used as a vocabulary baseline only; the ESS grammar is not the full AUTOSAR naming convention.
+The example selects Eve and Wr to realize the previously discussed event and write semantics, rather than introducing competing Evt or Write spellings. Vect and Mtrx replace Vec and Mat (Mat means Mathematical). Drvr is the Abbreviation for device driver (Short Name Drvr1); the same abbreviation also denotes a vehicle driver. Component responsibility resolves the meaning. R25-11 Appendix A is used as a vocabulary baseline only; the ESS grammar is not the full AUTOSAR naming convention.
