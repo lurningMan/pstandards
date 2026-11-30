@@ -3,7 +3,7 @@
 | Metadata | Value |
 | --- | --- |
 | Identifier | ESS-SWA-003 |
-| Version | 0.1.0 |
+| Version | 0.2.0 |
 | Status | Draft for Review — not approved |
 | Classification | Engineering standard |
 
@@ -58,6 +58,12 @@ This standard governs **execution architecture**, not functional decomposition, 
 **ESS-SWA-003-EA-019** — Priority and resource-access decisions SHOULD consider bounded blocking, starvation, deadlock, and priority inversion risks.
 
 **ESS-SWA-003-EA-020** — Execution architecture descriptions SHALL identify relevant processing-resource allocation and interrupt/task interaction boundaries.
+
+**ESS-SWA-003-EA-021** — The software architecture specification SHALL identify component entry points and orchestration activities by identifier, functional purpose, owner, activation bindings, execution contexts, dispatch authority and relevant temporal, ordering and synchronization contracts.
+
+**ESS-SWA-003-EA-022** — For event-triggered component entry points, the architecture SHALL identify event-to-entry-point bindings and their delivery, dispatch, ordering, reactivation and failure semantics consistent with ESS-SWA-002. A functional entry point MAY be bound to multiple activation mechanisms when its execution contract permits them.
+
+**ESS-SWA-003-EA-023** — The identifiers of component entry points and orchestration activities SHALL follow [ESS-SWD-001](../ESS-SWD-001/STANDARD.md); callback status alone SHALL NOT determine a functional entry point's identity.
 
 ## 4. Execution architecture conceptual model
 
@@ -175,15 +181,7 @@ Evaluate determinism, worst-case latency, event burstiness, coupling, execution 
 
 ### 14.1 Bare-metal periodic dispatcher
 
-```c
-for (;;) {
-    if (TakeDueFlag(FAST_GROUP)) { RunFastGroup(); }
-    if (TakeDueFlag(SLOW_GROUP)) { RunSlowGroup(); }
-    ProcessPendingEvents();
-}
-```
-
-`TakeDueFlag` represents an atomic or otherwise safe handoff from a timer/ISR; its exact implementation is platform-specific. This is not inherently deadline-safe: analyze loop interference and backlog behavior.
+A foreground dispatcher invokes the fast group when its release is pending and the slow group when its release is pending, then processes queued events. Release consumption must use an atomic or otherwise safe handoff from the timer/ISR. This is not inherently deadline-safe: analyze loop interference and backlog behavior.
 
 ### 14.2 RTOS with fast ISR and supervisory task
 
@@ -210,9 +208,13 @@ If the control chain runs in a deferred high-priority task instead, quantify wak
 
 A centralized coordinator can invoke `Acquire → Estimate → Control → Actuate` in one bounded sequence. A distributed design can emit completion events and allow each activity to trigger its successor. The latter must still specify event delivery, loss, timeouts, and the end-to-end deadline. Neither model is mandated.
 
+## Functional entry points and bindings (informative)
+
+An entry point names the behavior exposed by a component; a callback is a relationship between an activation source and that behavior. For example, the conversion-completion event `AdcDrvr_CnvnCmplEve` may activate `ISen_ProcCnvn`, without the latter's name encoding callback status. A periodic dispatcher or test harness could invoke the same entry point when its contract permits it. Middleware, provider code, an event router or a scheduler can establish the binding according to the selected interface and orchestration patterns. A single emitter may have multiple consumers; synchronous fan-out is not implied. Record the bindings explicitly in the architecture specification. See the [motor-controller worked example](../../examples/motor-controller/README.md).
+
 ## 15. Conformance review checklist (informative)
 
-- [ ] Are executable activities, contexts, activation sources, and processing resources identified?
+- [ ] Are executable activities, entry points, event bindings, contexts, activation sources, and processing resources identified?
 - [ ] Are functional component ownership and execution allocation distinguished?
 - [ ] Are dispatch authority and ordering dependencies explicit, regardless of orchestration style?
 - [ ] Are timing assumptions, deadlines, interference, and overload policies documented?

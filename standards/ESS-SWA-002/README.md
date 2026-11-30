@@ -1,6 +1,6 @@
 # ESS-SWA-002 — Data and Interface Design Patterns
 
-**Version:** 0.1.1  
+**Version:** 0.2.0  
 **Status:** Draft for Review
 
 Provides selectable patterns for data definition, physical storage, behavioral authority, access contracts, communication and execution semantics.
@@ -12,3 +12,5 @@ Provides selectable patterns for data definition, physical storage, behavioral a
 This draft is proposed for technical review and is not yet an approved policy.
 
 - [Companion execution architecture standard](../ESS-SWA-003/STANDARD.md)
+
+- [Naming and identifier conventions](../ESS-SWD-001/STANDARD.md)
