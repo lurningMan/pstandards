@@ -6,11 +6,12 @@
 | --- | --- | --- |
 | ESS-SWA-001 | Software Functional Composition | Existing |
 | ESS-SWA-002 | Data and Interface Design Patterns | Existing |
-| ESS-SWA-003 | Software Execution Architecture | Draft under review; bare metal, RTOS, scheduling, orchestration, concurrency, timing |
+| ESS-SWA-003 | Software Execution Architecture | Existing draft; bare metal, RTOS, scheduling, orchestration, concurrency, timing |
 | ESS-SWA-004 | Software State and Lifecycle Architecture | Proposed; operating modes, state machines, transitions, startup and recovery |
 | ESS-SWA-005 | Fault Management and Diagnostic Architecture | Proposed; fault detection, qualification, reaction, propagation, supervision |
 | ESS-SWA-006 | Software Resource and Memory Architecture | Proposed; memory, stack/heap, CPU budgets, peripheral ownership, protection |
 | ESS-SWA-007 | Software Deployment and Distribution Architecture | Proposed; cores, processors, nodes, allocation, distributed execution |
+| ESS-SWD-001 | Software Naming and Identifier Conventions | Draft for review; coordinated architecture amendments |
 | ESS-CM-001 | Engineering Configuration and Baseline Management | Existing |
 
 ## Cross-cutting topics to develop in tandem
@@ -24,7 +25,7 @@
 
 ## Near-term review sequence
 
-1. Review SWA-003 terminology and its normative requirements.
-2. Reconcile execution-contract boundaries across SWA-001 and SWA-002.
+1. Review SWD-001 and coordinated amendments to SWA-001/002/003.
+2. Verify the worked example and project dictionary/vocabulary approach.
 3. Develop SWA-004 state/lifecycle concepts, then SWA-005 fault management.
 4. Revisit resource/deployment standards and any gaps identified by worked examples.

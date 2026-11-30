@@ -3,7 +3,7 @@
 | Metadata | Value |
 | --- | --- |
 | Identifier | ESS-SWA-001 |
-| Version | 0.1.1 |
+| Version | 0.2.0 |
 | Status | Draft for Review — not approved |
 | Classification | Engineering standard |
 
@@ -23,7 +23,7 @@ This standard is technology-independent. Applicability and deviations should be 
 
 **ESS-SWA-001-FC-002** — Each component SHALL be associated with at least one feature, including a platform or infrastructure feature when appropriate.
 
-**ESS-SWA-001-FC-003** — A component SHALL define its public provided interfaces and required external interfaces.
+**ESS-SWA-001-FC-003** — A component SHALL specify its public provided interfaces and required external interfaces; declaration and implementation placement are independent design decisions.
 
 **ESS-SWA-001-FC-004** — Component-internal module interfaces MAY remain private to that component.
 
@@ -46,6 +46,10 @@ This standard is technology-independent. Applicability and deviations should be 
 **ESS-SWA-001-FC-013** — Public interfaces SHOULD group cohesive contracts; a component MAY expose multiple logical interfaces.
 
 **ESS-SWA-001-FC-014** — Cyclic component dependencies SHOULD be avoided and justified when retained.
+
+**ESS-SWA-001-FC-015** — Each intercomponent interface in a resolved engineering configuration SHALL have exactly one providing component responsible for its semantic contract. Required interfaces and alternate provider selections SHALL resolve unambiguously to that provider.
+
+**ESS-SWA-001-FC-016** — The software architecture specification SHALL identify component namespaces, provided and required interfaces, and externally invocable component entry points. Identifiers SHALL conform to [ESS-SWD-001](../ESS-SWD-001/STANDARD.md).
 
 ## 4. Functional entities
 
@@ -87,10 +91,14 @@ Diagnostics feature --------> RotorPosition component
 
 Functional components own behavior and modules, not necessarily threads, interrupts, or dispatchers. A single execution context can invoke activities from multiple components, while one component can contribute activities to multiple contexts. Activation, execution-context allocation, scheduling, orchestration, and temporal feasibility are governed by [ESS-SWA-003](../ESS-SWA-003/STANDARD.md). Centralized and distributed orchestration are both permissible; neither changes module/component ownership.
 
+## Interface ownership and component identity (informative)
+
+A provider owns the meaning and obligations of its public contract, not necessarily its declarations, storage or implementation. A component entry point implements functional behavior; an intercomponent interface exposes an interaction contract. An entry point can implement an interface or be invoked through a dispatcher, middleware, or other reviewed mechanism. One interface provider may serve many consumers; alternate providers are selected per configuration. Feature membership and deployment do not define component namespace. See ESS-SWA-002 for authority and implementation pattern selection and ESS-SWA-003 for invocation bindings.
+
 ## 12. Conformance review checklist (informative)
 
 - [ ] Does every module have exactly one component owner?
-- [ ] Can external users identify provided and required contracts?
+- [ ] Can external users identify provided and required contracts, a single provider for each, and the component entry points?
 - [ ] Are private interfaces shielded from other components?
 - [ ] Are feature realizations traceable, including cross-disciplinary elements?
 - [ ] Have high-coupling and cyclic dependencies been reviewed?
