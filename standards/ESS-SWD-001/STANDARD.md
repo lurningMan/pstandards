@@ -35,7 +35,7 @@ Companion standards: [ESS-SWA-001](../ESS-SWA-001/STANDARD.md), [ESS-SWA-002](..
 
 **ESS-SWD-001-NI-007** — Data identifiers SHALL comprise a descriptive semantic name followed by a mandatory mathematical-form token, using the controlled vocabulary. Mathematical form SHALL describe engineering meaning rather than implementation container or primitive type.
 
-**ESS-SWD-001-NI-008** — Data names SHALL NOT require semantic-role prefixes, a mandatory engineering quantity/logical-kind slot, or storage, protection or retention classifications. Physical quantity terms and meaningful lifecycle, source or reference-frame qualifiers MAY appear within the descriptive name where needed to distinguish engineering meaning.
+**ESS-SWD-001-NI-008** — Identifiers SHALL NOT encode a semantic-role prefix, a separate engineering quantity/logical-kind classification slot, or storage, protection or retention classifications. Physical quantity terms and meaningful lifecycle, source or reference-frame qualifiers MAY appear within the descriptive name where needed to distinguish engineering meaning.
 
 **ESS-SWD-001-NI-009** — Callable data access operations SHALL use the provider namespace, Get or Set as appropriate, and the complete semantic data name including its mathematical form. Get denotes obtaining the exposed value; Set denotes establishing it under the authorized mutation contract. Naming alone does not grant authorization.
 

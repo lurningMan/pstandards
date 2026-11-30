@@ -63,12 +63,12 @@ A centrally defined signal does not necessarily require centrally allocated stor
 | --- | --- | --- | --- |
 | P1 | Encapsulated component state | Component / component / component | Internal control algorithm state |
 | P2 | Shared contract, provider storage | Shared definition / component / component | Stable types with interchangeable providers |
-| P3 | Centralized data and access | Middleware / middleware / middleware access API | Common telemetry and shared signals |
-| P4 | Central data with component behavior | Middleware / middleware / component-owned access behavior | Stable product-family data with replaceable real/stub providers |
+| P3 | Centralized data and access | Shared contract definition / middleware / middleware access API | Common telemetry and shared signals |
+| P4 | Central data with component behavior | Shared contract definition / middleware / component-owned access behavior | Stable product-family data with replaceable real/stub providers |
 | P5 | Service abstraction | Service contract / provider / service API | Commands, transactions, validation |
 | P6 | Message exchange | Message schema / queue or buffer / producer and router | Events, asynchronous telemetry |
 
-Patterns are composable, not mutually exclusive. Pattern selection is per interface or data domain, not necessarily per project.
+Patterns are composable, not mutually exclusive. Pattern selection is per interface or data domain, not necessarily per project. The contract column describes definition placement, not the semantic provider; each intercomponent contract still has a single providing component under ESS-SWA-001.
 
 ### 5.1 P1 — Encapsulated component state
 **Select when:** state is implementation-specific, external clients need behavior rather than raw storage, and ownership is unambiguous. **Tradeoff:** limited generic introspection.
